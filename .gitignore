@@ -21,3 +21,6 @@ photos/
 rsgb/
 sidebar-additional-builds/
 *.canvas
+
+# Editor's edited manuscript and figures (not for the public repo)
+A synthetic panadapter built with agentic AI - pjds edits1/
