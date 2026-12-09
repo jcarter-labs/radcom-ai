@@ -42,12 +42,12 @@ Numbering follows the article. The eight figures are in `figures/`.
 | Fig | Title (description) | Section | Image |
 |---|---|---|---|
 | 1 | Desert photo (my portable operating position) | 1 | [fig-1-desert-operations.jpeg](figures/fig-1-desert-operations.jpeg) |
-| 2 | DX Spotter screenshot (the finished app on Windows) | 1 | [fig-2-screenshot-actual.png](figures/fig-2-screenshot-actual.png) |
+| 2 | DX Spotter screenshot (the finished app on Windows: RBN spots on the left scale, POTA on the right) | 1 | [fig-2-screenshot-actual.png](figures/fig-2-screenshot-actual.png) |
 | 3 | DX Spotter flow (spots through parser and filter to the display) | 1 | [fig-3-dx-spotter-flow.png](figures/fig-3-dx-spotter-flow.png) |
 | 4 | Installing GitHub (the five setup steps) | 2 | [fig-4-github-setup-flow-v7.png](figures/fig-4-github-setup-flow-v7.png) |
 | 5 | Masterplan flowchart (inputs to a verified app) | 3 | [fig-5-masterplan-flow.png](figures/fig-5-masterplan-flow.png) |
 | 6 | Masterplan generator template (20 prompts in four sections) | 3 | [fig-6-masterplan-template.png](figures/fig-6-masterplan-template.png) |
-| 7 | screenshot.png (the band-map look given to the agent) | 4 | [fig-7-screenshot-band-map-starter.png](figures/fig-7-screenshot-band-map-starter.png) |
+| 7 | Band-map starter screenshot, given to the agent as screenshot.png (the look wanted) | 4 | [fig-7-band-map-starter.png](figures/fig-7-band-map-starter.png) |
 | 8 | idea.md (the app brief) | 4 | [fig-8-idea-clean.png](figures/fig-8-idea-clean.png) |
 
 ## Layout
