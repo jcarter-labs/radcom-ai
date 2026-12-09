@@ -47,7 +47,7 @@ Numbering follows the article. The eight figures are in `figures/`.
 | 4 | Installing GitHub (the five setup steps) | 2 | [fig-4-github-setup-flow-v7.png](figures/fig-4-github-setup-flow-v7.png) |
 | 5 | Masterplan flowchart (inputs to a verified app) | 3 | [fig-5-masterplan-flow.png](figures/fig-5-masterplan-flow.png) |
 | 6 | Masterplan generator template (20 prompts in four sections) | 3 | [fig-6-masterplan-template.png](figures/fig-6-masterplan-template.png) |
-| 7 | Band-map starter screenshot, given to the agent as screenshot.png (the look wanted) | 4 | [fig-7-band-map-starter.png](figures/fig-7-band-map-starter.png) |
+| 7 | Band-map starter screenshot, given to the agent as screenshot.png (the look wanted) | 4 | [fig-7-screenshot-starter.png](figures/fig-7-screenshot-starter.png) |
 | 8 | idea.md (the app brief) | 4 | [fig-8-idea-clean.png](figures/fig-8-idea-clean.png) |
 
 ## Layout
