@@ -32,7 +32,13 @@ The article's figures and prompts were fixed before printing. I have revised som
    Read and follow all the Ground Rules, and then execute the prompts in the masterplan.
    ```
 
-For the wrap-up and build steps, see [`masterplan/masterplan-expanded.md`](masterplan/masterplan-expanded.md), the same generator with added commentary.
+8. When the agent has saved the customised masterplan, close the session and start a new one in the same folder (in Claude Code, type `/exit`, then `claude`). Paste:
+
+   ```
+   Build from masterplan.md, starting with Task 1. Keep going unless a test fails or you need my decision.
+   ```
+
+For the steps in between (review, tighten and commit the masterplan) and tips for when a build goes wrong, see [`masterplan/masterplan-expanded.md`](masterplan/masterplan-expanded.md), the same generator with added commentary.
 
 ![The masterplan generator template, revised after printing: 20 prompts arranged under four sections](masterplan/masterplan-generator.png)
 
