@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these files, please cite the RadCom article they accompany."
+title: "radcom-ai: files for 'A synthetic panadapter built with agentic AI'"
+type: dataset
+authors:
+  - family-names: Carter
+    given-names: John
+date-released: 2026-12-20
+license: CC-BY-4.0
+repository-code: "https://github.com/jcarter-labs/radcom-ai"
+url: "https://github.com/jcarter-labs/radcom-ai"
+preferred-citation:
+  type: article
+  title: "A synthetic panadapter built with agentic AI"
+  authors:
+    - family-names: Carter
+      given-names: John
+  journal: "RadCom"
+  year: 2027
+  month: 2
+  start: 24
+  end: 27

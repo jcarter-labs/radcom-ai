@@ -64,7 +64,8 @@ The eight figures are in `figures/`. Figures marked revised after printing diffe
 - `masterplan/masterplan-expanded.md` - the generator with commentary, getting-started steps and wrap-up
 - `masterplan/masterplan-generator.png` - an image of the generator
 - `figures/` - figures 1 to 8 for the article (screenshots as lossless PNG)
-- `LICENSE` - the MIT licence
+- `CITATION.cff` - how to cite this repository
+- `LICENSE` - the Creative Commons Attribution 4.0 licence
 
 ## About the article
 
@@ -76,4 +77,4 @@ It grew from my 2026 RSGB Convention talk, "The Spec Is the New Schematic" (slid
 
 ## Licence
 
-Everything in this repository, including the masterplan generator and the figures, is released under the MIT licence (see [`LICENSE`](LICENSE)). Copyright (c) 2026 John Carter.
+Everything in this repository, including the masterplan generator and the figures, is released under the [Creative Commons Attribution 4.0 International licence](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0; see [`LICENSE`](LICENSE)). You may copy, adapt and share it, including commercially, if you credit John Carter and say if you made changes. Copyright 2026 John Carter.
