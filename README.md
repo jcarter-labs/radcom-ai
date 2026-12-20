@@ -1,33 +1,75 @@
 # radcom-ai
 
-Based on the 2026 RSGB Convention talk "The Spec Is the New Schematic" (slides and spec template: [rsgb-sdd-n6yu](https://github.com/jcarter-labs/rsgb-sdd-n6yu)).
+Files for "A synthetic panadapter built with agentic AI" by John Carter, N6YU, RadCom, February 2027, pp 24-27.
 
-![Masterplan generator flow: the Masterplan Generator, an idea and a screenshot feed the Masterplan Phase (Ground Rules, Project Brief, Architecture, Task Plan), which produces a customized masterplan for the Coding and Testing Phase (Task 1, Task 2 ... Verified App)](figures/fig-5-masterplan-flow.png)
+Follow the article's steps with the files here, then build your own app. The finished app is at [synthetic-panadapter](https://github.com/jcarter-labs/synthetic-panadapter).
 
-## Masterplan generator
+![Masterplan generator flow: the Masterplan Generator, an idea and a screenshot feed the Masterplan Phase (Ground Rules, Project Brief, Architecture, Task Plan), which produces a customised masterplan for the Coding and Testing Phase (Task 1, Task 2 ... Verified App)](figures/fig-5-masterplan-flow.png)
 
-The [masterplan generator](masterplan/masterplan-generator.md) is the template the article is about: 20 prompts in four sections (Ground Rules, Project Brief, Architecture and Task Plan). You answer a few questions about your app, paste the prompts into Claude Code, and the agent builds a customized `masterplan.md` that it then uses to build your app. The [masterplan expanded](masterplan/masterplan-expanded.md) is the masterplan-generator with additional commentary with getting started information and instructions on how to wrap up the build.
+## Changes since print
 
-![The masterplan generator template: 20 prompts arranged under four sections](masterplan/masterplan-generator.png)
+The article's figures and prompts were fixed at the December 2026 proof. I have revised some files since, so this repository differs from the printed pages in the following ways.
 
-### How to use it
+- **The masterplan is the December 2026 revision.** [`masterplan/masterplan.md`](masterplan/masterplan.md) is not the version printed in Figure 6. Most changes are wording. About six change what the agent does:
+  - it captures the app window's pixels and measures them against the screen list;
+  - it stops before live server calls;
+  - it tests each data source on a simulator by default;
+  - it notes any settings that differ from the app's defaults, and tests both;
+  - it makes one approved live check per stage, under 60 seconds;
+  - the Task Plan measures the real window, and tests on a simulator before live servers.
+- **Figures 2, 6, 7 and 8 are revised.** Each is marked "revised" in the table below.
+  - Figure 2: a newer window of the finished app.
+  - Figure 6: the December prompts.
+  - Figure 7: a starter screenshot with FREQ, BW, LOC and Fade buttons.
+  - Figure 8: an `idea.md` for an app built on Windows 11.
+- Figures 1, 3, 4 and 5 are as printed.
 
-- Create a Projects directory if you don't have one.
-- Create a folder in that directory for your new app idea.
-- Download `masterplan-generator.md` into that folder.
-- Copy a text description of your idea and a visual representation or screenshot of the UI into the folder.
-- Run Claude Code from that directory.
-- PASTE:
+## Try it
 
-  ```
-  Read and review the masterplan-generator.md and use it to customize a masterplan.md for myapp and screenshot.
-  ```
+1. Create a Projects folder if you don't have one, and a folder in it for your app idea, for example `myapp`.
+2. Download [`masterplan-generator.md`](masterplan/masterplan-generator.md) into that folder. On GitHub, open the file and use the "Download raw file" button; saving the page's link can save a web page instead of the file. The article calls this file `masterplan.md`; [`masterplan/masterplan.md`](masterplan/masterplan.md) is an identical copy.
+3. Add a text description of your idea (`idea.md`) and a screenshot or sketch of the screen you want (`screenshot.png`).
+4. Make the folder its own Git repository, create a private GitHub repository for it, then commit and push the files.
+5. Run your agent from that folder: Claude Code or Codex. I have tested both. I have not tested Gemini CLI.
+6. Paste:
 
-- PASTE:
+   ```
+   Read and review the masterplan-generator.md and use it to customise a masterplan.md for myapp and screenshot.
+   ```
 
-  ```
-  Read and follow all the Ground Rules, and then execute the prompts in the masterplan.
-  ```
+7. Paste:
+
+   ```
+   Read and follow all the Ground Rules, and then execute the prompts in the masterplan.
+   ```
+
+For the wrap-up and build steps, see [`masterplan/masterplan-expanded.md`](masterplan/masterplan-expanded.md), the same generator with added commentary.
+
+![The masterplan generator template, revised December 2026: 20 prompts arranged under four sections](masterplan/masterplan-generator.png)
+
+## Figures
+
+Page numbers follow the article. The eight figures are in `figures/`. Revised figures differ from the printed pages.
+
+| Fig | Page | Description | Image |
+|---|---|---|---|
+| 1 | 24 | Desert photo (my portable operating position) | [fig-1-desert-operations.jpeg](figures/fig-1-desert-operations.jpeg) |
+| 2 | 24 | DX Spotter screenshot, **revised** (the finished app on Windows: RBN spots on the left scale, POTA on the right) | [fig-2-screenshot-app.png](figures/fig-2-screenshot-app.png) |
+| 3 | 25 | POTA.app spots from web pass through | [fig-3-dx-spotter-flow.png](figures/fig-3-dx-spotter-flow.png) |
+| 4 | 25 | The steps of setting up GitHub | [fig-4-github-setup-flow-v7.png](figures/fig-4-github-setup-flow-v7.png) |
+| 5 | 26 | Masterplan flowchart (inputs to a verified app) | [fig-5-masterplan-flow.png](figures/fig-5-masterplan-flow.png) |
+| 6 | 26 | Masterplan generator template, **revised December 2026** (20 prompts in four sections) | [fig-6-masterplan-template.png](figures/fig-6-masterplan-template.png) |
+| 7 | 27 | Band-map starter screenshot, **revised** (FREQ, BW, LOC and Fade buttons), given to the agent to show the general look wanted | [fig-7-screenshot-starter.png](figures/fig-7-screenshot-starter.png) |
+| 8 | 27 | `idea.md`, **revised** (the app brief, for an app built on Windows 11) | [fig-8-idea-clean.png](figures/fig-8-idea-clean.png) |
+
+## Layout
+
+- `masterplan/masterplan-generator.md` - the masterplan generator, December 2026
+- `masterplan/masterplan.md` - an identical copy, named as the article calls it
+- `masterplan/masterplan-expanded.md` - the generator with commentary, getting-started steps and wrap-up
+- `masterplan/masterplan-generator.png` - an image of the generator
+- `figures/` - figures 1 to 8 for the article (screenshots as lossless PNG)
+- `LICENSE` - the MIT licence
 
 ## About the article
 
@@ -35,26 +77,8 @@ Operating remotely from the Mojave Desert with a KX3 and no panadapter, I wanted
 
 This article shows a more dependable method, borrowed from the workbench: write a masterplan, which is the software equivalent of a schematic, before any code is built. I begin with a short guide to setting up Claude Code and GitHub for readers who have never used a terminal, then follow the masterplan's four parts (Ground Rules, Project Brief, Architecture and Task Plan) from a one-paragraph idea and a single screenshot to a working program. The masterplan, not the AI's output, is what you keep and share.
 
-## Figures
-
-Numbering follows the article. The eight figures are in `figures/`.
-
-| Fig | Title (description) | Section | Image |
-|---|---|---|---|
-| 1 | Desert photo (my portable operating position) | 1 | [fig-1-desert-operations.jpeg](figures/fig-1-desert-operations.jpeg) |
-| 2 | DX Spotter screenshot (the finished app on Windows: RBN spots on the left scale, POTA on the right) | 1 | [fig-2-screenshot-app.png](figures/fig-2-screenshot-app.png) |
-| 3 | DX Spotter flow (spots through parser and filter to the display) | 1 | [fig-3-dx-spotter-flow.png](figures/fig-3-dx-spotter-flow.png) |
-| 4 | Installing GitHub (the five setup steps) | 2 | [fig-4-github-setup-flow-v7.png](figures/fig-4-github-setup-flow-v7.png) |
-| 5 | Masterplan flowchart (inputs to a verified app) | 3 | [fig-5-masterplan-flow.png](figures/fig-5-masterplan-flow.png) |
-| 6 | Masterplan generator template (20 prompts in four sections) | 3 | [fig-6-masterplan-template.png](figures/fig-6-masterplan-template.png) |
-| 7 | Band-map starter screenshot, given to the agent as screenshot.png (the look wanted) | 4 | [fig-7-screenshot-starter.png](figures/fig-7-screenshot-starter.png) |
-| 8 | idea.md (the app brief) | 4 | [fig-8-idea-clean.png](figures/fig-8-idea-clean.png) |
-
-## Layout
-
-- `masterplan/` - the masterplan generator and an image of it
-- `figures/` - figures 1 to 8 for the article (screenshots as lossless PNG)
+It grew from my 2026 RSGB Convention talk, "The Spec Is the New Schematic" (slides and template: [rsgb-sdd-n6yu](https://github.com/jcarter-labs/rsgb-sdd-n6yu)).
 
 ## Licence
 
-The masterplan generator in `masterplan/` is released under the MIT licence (see `masterplan/LICENSE`). The figures in `figures/` are the author's own and illustrate the RadCom article; they are not covered by that licence.
+Everything in this repository, including the masterplan generator and the figures, is released under the MIT licence (see [`LICENSE`](LICENSE)). Copyright (c) 2026 John Carter.

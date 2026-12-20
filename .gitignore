@@ -24,3 +24,12 @@ sidebar-additional-builds/
 
 # Editor's edited manuscript and figures (not for the public repo)
 A synthetic panadapter built with agentic AI - pjds edits1/
+
+# --- Local planning pages (not for the repo) ---
+local/
+
+# --- Proof and editor working material (local only) ---
+proof/
+radcom-ai-article-proof-corrections.pdf
+radcom-ai-edits/
+radcom-ai-edits.zip
