@@ -8,21 +8,10 @@ Follow the article's steps with the files here, then build your own app. The fin
 
 ## Changes since print
 
-The article's figures and prompts were fixed at the December 2026 proof. I have revised some files since, so this repository differs from the printed pages in the following ways.
+The article's figures and prompts were fixed before printing. I have revised some files since, so this repository differs from the printed pages.
 
-- **The masterplan is the December 2026 revision.** [`masterplan/masterplan.md`](masterplan/masterplan.md) is not the version printed in Figure 6. Most changes are wording. About six change what the agent does:
-  - it captures the app window's pixels and measures them against the screen list;
-  - it stops before live server calls;
-  - it tests each data source on a simulator by default;
-  - it notes any settings that differ from the app's defaults, and tests both;
-  - it makes one approved live check per stage, under 60 seconds;
-  - the Task Plan measures the real window, and tests on a simulator before live servers.
-- **Figures 2, 6, 7 and 8 are revised.** Each is marked "revised" in the table below.
-  - Figure 2: a newer window of the finished app.
-  - Figure 6: the December prompts.
-  - Figure 7: a starter screenshot with FREQ, BW, LOC and Fade buttons.
-  - Figure 8: an `idea.md` for an app built on Windows 11.
-- Figures 1, 3, 4 and 5 are as printed.
+- **The masterplan has been revised.** [`masterplan/masterplan.md`](masterplan/masterplan.md) is not the version printed in Figure 6. Most changes are wording; about six change what the agent does.
+- **Figures 2, 6, 7 and 8 are revised:** a newer window of the finished app (2), the revised prompts (6), a starter screenshot with FREQ, BW, LOC and Fade buttons (7), and an `idea.md` for an app built on Windows 11 (8).
 
 ## Try it
 
@@ -45,26 +34,26 @@ The article's figures and prompts were fixed at the December 2026 proof. I have 
 
 For the wrap-up and build steps, see [`masterplan/masterplan-expanded.md`](masterplan/masterplan-expanded.md), the same generator with added commentary.
 
-![The masterplan generator template, revised December 2026: 20 prompts arranged under four sections](masterplan/masterplan-generator.png)
+![The masterplan generator template, revised after printing: 20 prompts arranged under four sections](masterplan/masterplan-generator.png)
 
 ## Figures
 
-Page numbers follow the article. The eight figures are in `figures/`. Revised figures differ from the printed pages.
+The eight figures are in `figures/`. Figures marked revised after printing differ from the printed pages.
 
-| Fig | Page | Description | Image |
-|---|---|---|---|
-| 1 | 24 | Desert photo (my portable operating position) | [fig-1-desert-operations.jpeg](figures/fig-1-desert-operations.jpeg) |
-| 2 | 24 | DX Spotter screenshot, **revised** (the finished app on Windows: RBN spots on the left scale, POTA on the right) | [fig-2-screenshot-app.png](figures/fig-2-screenshot-app.png) |
-| 3 | 25 | POTA.app spots from web pass through | [fig-3-dx-spotter-flow.png](figures/fig-3-dx-spotter-flow.png) |
-| 4 | 25 | The steps of setting up GitHub | [fig-4-github-setup-flow-v7.png](figures/fig-4-github-setup-flow-v7.png) |
-| 5 | 26 | Masterplan flowchart (inputs to a verified app) | [fig-5-masterplan-flow.png](figures/fig-5-masterplan-flow.png) |
-| 6 | 26 | Masterplan generator template, **revised December 2026** (20 prompts in four sections) | [fig-6-masterplan-template.png](figures/fig-6-masterplan-template.png) |
-| 7 | 27 | Band-map starter screenshot, **revised** (FREQ, BW, LOC and Fade buttons), given to the agent to show the general look wanted | [fig-7-screenshot-starter.png](figures/fig-7-screenshot-starter.png) |
-| 8 | 27 | `idea.md`, **revised** (the app brief, for an app built on Windows 11) | [fig-8-idea-clean.png](figures/fig-8-idea-clean.png) |
+| Fig | Description | Image |
+|---|---|---|
+| 1 | Desert photo (my portable operating position) | [fig-1-desert-operations.jpeg](figures/fig-1-desert-operations.jpeg) |
+| 2 | DX Spotter screenshot, **revised after printing** (the finished app on Windows: RBN spots on the left scale, POTA on the right) | [fig-2-screenshot-app.png](figures/fig-2-screenshot-app.png) |
+| 3 | POTA.app spots from web pass through | [fig-3-dx-spotter-flow.png](figures/fig-3-dx-spotter-flow.png) |
+| 4 | The steps of setting up GitHub | [fig-4-github-setup-flow-v7.png](figures/fig-4-github-setup-flow-v7.png) |
+| 5 | Masterplan flowchart (inputs to a verified app) | [fig-5-masterplan-flow.png](figures/fig-5-masterplan-flow.png) |
+| 6 | Masterplan generator template, **revised after printing** (20 prompts in four sections) | [fig-6-masterplan-template.png](figures/fig-6-masterplan-template.png) |
+| 7 | Band-map starter screenshot, **revised after printing** (FREQ, BW, LOC and Fade buttons), given to the agent to show the general look wanted | [fig-7-screenshot-starter.png](figures/fig-7-screenshot-starter.png) |
+| 8 | `idea.md`, **revised after printing** (the app brief, for an app built on Windows 11) | [fig-8-idea-clean.png](figures/fig-8-idea-clean.png) |
 
 ## Layout
 
-- `masterplan/masterplan-generator.md` - the masterplan generator, December 2026
+- `masterplan/masterplan-generator.md` - the masterplan generator
 - `masterplan/masterplan.md` - an identical copy, named as the article calls it
 - `masterplan/masterplan-expanded.md` - the generator with commentary, getting-started steps and wrap-up
 - `masterplan/masterplan-generator.png` - an image of the generator
